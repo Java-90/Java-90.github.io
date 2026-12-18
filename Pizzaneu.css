@@ -1,0 +1,284 @@
+html {
+  scroll-behavior: smooth;
+}
+* {
+  margin: 0;
+}
+.hero {
+  width: 100%;
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url(/bild2/240_F_210324895_p4QCIvP387XuItXdjXlAauVNf0QVJ9kz.jpg);
+  background-size: cover;
+}
+
+.title {
+  font-weight: bold;
+  font-size: 5rem;
+  color: white;
+  margin: 0px;
+  font-family: lobster;
+}
+.subtitle {
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 2rem;
+}
+
+.hero-action {
+  padding: 20px 70px;
+  background-color: rgb(255, 0, 0);
+  text-decoration: none;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-top: 70px;
+  border: solid rgba(255, 0, 0, 0.648);
+  transition: all 0.5s;
+}
+
+.hero-action3 {
+  padding: 20px 60px;
+  background-color: transparent;
+  text-decoration: none;
+  color: red;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-top: 70px;
+  border: solid rgba(255, 0, 0, 0.648);
+  transition: all 0.5s;
+}
+
+.hero-action:hover {
+  background-color: transparent;
+  color: red;
+}
+
+.hero-action3:hover {
+  background-color: red;
+  color: white;
+}
+
+.hero-action4 {
+  color: white;
+  text-decoration: none;
+}
+.hero-action4:hover {
+  color: red;
+  transition: all 0.5s;
+}
+
+.nav1 {
+  width: 100%;
+  height: 10vh;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: rgba(0, 0, 0, 0.858);
+
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 80px;
+}
+
+.nav1a {
+  text-decoration: none;
+  color: white;
+  text-transform: uppercase;
+  transition: all 0.4s;
+}
+
+.nav1a:hover {
+  color: red;
+}
+
+.nav2 {
+  height: 90vh;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.9);
+  display: flex;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.nav2a {
+  height: 100%;
+  width: 50%;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0px 150px;
+}
+
+.nav2b {
+  height: 100%;
+  width: 50%;
+  padding-right: 120px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+span {
+  border-bottom: solid red 1px;
+}
+
+.nav2ba {
+  height: 70%;
+  width: 50%;
+
+  background-image: url(/bild2/about-1\ \(1\).jpg);
+  background-size: cover;
+}
+
+.nav2bb {
+  height: 70%;
+  width: 50%;
+
+  display: flex;
+  flex-direction: column;
+}
+.nav2bba {
+  height: 50%;
+  width: 100%;
+
+  background-image: url(/bild2/about-2\ \(1\).jpg);
+  background-size: cover;
+}
+
+.nav2bbb {
+  height: 50%;
+  width: 100%;
+
+  background-image: url(/bild2/about-3\ \(1\).jpg);
+  background-size: cover;
+}
+
+.hero-action2 {
+  padding: 20px 40px;
+  background-color: rgb(255, 0, 0);
+  text-decoration: none;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+
+  border: solid rgba(255, 0, 0, 0.648);
+  transition: all 0.5s;
+}
+
+.hero-action2 {
+  width: 120px;
+  text-align: center;
+  margin-top: 30px;
+}
+
+.hero-action2:hover {
+  background-color: transparent;
+  color: red;
+}
+
+.offnungszeiten {
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 70vh;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)),
+    url(/bild2/240_F_271760938_clzjO6pJAevmLoNPK7E8ZR4tKIKCq6VI.jpg);
+  background-size: cover;
+}
+
+td {
+  width: 200px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.3rem;
+  padding: 5px 0px;
+}
+
+th {
+  text-align: left;
+  font-size: 2.2rem;
+
+  padding-bottom: 20px;
+
+  .span1 {
+    border-bottom: solid red 1px;
+  }
+}
+
+.section1 {
+  display: flex;
+  height: 90vh;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.865);
+  justify-content: space-around;
+  align-items: center;
+}
+
+.section1a {
+  height: 60%;
+  width: 40%;
+  background-image: url(/bild2/contact.jpg);
+  background-size: cover;
+}
+
+.section1b {
+  display: flex;
+  flex-direction: column;
+  height: 60%;
+  width: 30%;
+  display: flex;
+
+  color: white;
+  font-size: 1.3rem;
+}
+
+.section1ba {
+  display: flex;
+  height: 100%;
+  gap: 15px;
+}
+
+.heromove {
+  align-self: flex-end;
+  display: flex;
+  padding: 15px 30px;
+  font-size: 1.2rem;
+  margin-bottom: 190px;
+  width: 140px;
+}
+
+.h1a {
+  border-bottom: solid 1px red;
+}
+
+.nav3 {
+  height: 10vh;
+  display: flex;
+  gap: 70px;
+  justify-content: center;
+  font-size: 1rem;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  width: 100%;
+  padding-top: 60px;
+  background-color: rgba(0, 0, 0, 0.808);
+  text-transform: uppercase;
+}
+.nav3b {
+  width: 100%;
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.808);
+  align-self: flex-end;
+  padding-bottom: 50px;
+  color: white;
+}
+
+.Speiekartebutton {
+  margin-top: 60px;
+}
